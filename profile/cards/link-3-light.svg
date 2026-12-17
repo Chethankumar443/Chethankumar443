@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="74" viewBox="0 0 300 74" role="img" aria-label="X — @j_ulavi">
+  <title>X — @j_ulavi</title>
+  <style>
+    
+    .font-main { font-family: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="299" height="73" rx="16" fill="#FAF7F2" stroke="#DFD7C8" />
+  
+    <g transform="translate(22, 24) scale(1.1)"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="#1B4332" /></g>
+    <text x="62" y="34" font-size="16" font-weight="700" fill="#14221B" class="font-main">X</text>
+    <text x="62" y="54" font-size="12.5" font-weight="500" fill="#52635A" class="font-main">@j_ulavi</text>
+  
+</svg>

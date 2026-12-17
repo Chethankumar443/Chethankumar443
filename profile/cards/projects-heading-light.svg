@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="64" viewBox="0 0 1280 64" role="img" aria-label="Featured Projects">
+  <title>Featured Projects</title>
+  <style>
+    
+    .font-main { font-family: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="63" rx="16" fill="#FAF7F2" stroke="#DFD7C8" />
+  
+    <rect x="32" y="24" width="14" height="14" rx="3.5" fill="#1B4332" />
+    <text x="58" y="36" font-size="14" font-weight="700" letter-spacing="0.1em" fill="#14221B" class="font-main">FEATURED PROJECTS</text>
+    <text x="1244" y="36" text-anchor="end" font-size="12.5" font-weight="500" fill="#52635A" class="font-main">Click any card to open repository</text>
+  
+</svg>

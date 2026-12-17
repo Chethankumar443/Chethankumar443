@@ -1,0 +1,116 @@
+{
+  "username": "Chethankumar443",
+  "devName": "Chethankumar443",
+  "fullName": "Chethan Kumar Jagadish Ulavi",
+  "shortName": "CHETHAN",
+  "role": "Front-End Developer & Cloud Computing",
+  "location": "Mangalore, Karnataka",
+  "recentActivity": [
+    {
+      "repo": "Brand-Sage-Skills",
+      "message": "Updated brand strategy & modular AI skills workflow",
+      "date": "Recent"
+    },
+    {
+      "repo": "ClipCut",
+      "message": "Refined media clipping pipeline & creator UI",
+      "date": "Recent"
+    },
+    {
+      "repo": "VC-Studios",
+      "message": "Shipped editorial studio layout & motion polish",
+      "date": "Recent"
+    },
+    {
+      "repo": "IndiaSkills",
+      "message": "2025 State Bronze Medal -> Targeting 2027 Gold",
+      "date": "Milestone"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Brand-Sage-Skills",
+      "url": "https://github.com/Chethankumar443/Brand-Sage-Skills",
+      "description": "Structured brand strategy and modular AI skill workflows for digital systems.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Branding", "AI Skills", "System"]
+    },
+    {
+      "name": "ClipCut",
+      "url": "https://github.com/Chethankumar443/ClipCut",
+      "description": "Fast, clean media and video clipping workflow built for web creators.",
+      "language": "JavaScript",
+      "languageColor": "#F7DF1E",
+      "tags": ["Media", "Web App", "UI"]
+    },
+    {
+      "name": "VC-Studios",
+      "url": "https://github.com/Chethankumar443/VC-Studios",
+      "description": "Editorial creative studio web experience focused on layout and performance.",
+      "language": "HTML / CSS",
+      "languageColor": "#E34F26",
+      "tags": ["Front-End", "Design", "Motion"]
+    },
+    {
+      "name": "Chethankumar443",
+      "url": "https://github.com/Chethankumar443",
+      "description": "Automated SVG GitHub profile generator built with Node.js and GitHub Actions.",
+      "language": "JavaScript",
+      "languageColor": "#F7DF1E",
+      "tags": ["SVG", "Automation", "Cloud"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@_chethan_kumar_3546",
+      "url": "https://www.instagram.com/_chethan_kumar_3546",
+      "slug": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@Chethankumar443",
+      "url": "https://github.com/Chethankumar443",
+      "slug": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "chethan-kumar",
+      "url": "https://www.linkedin.com/in/chethan-kumar-jagadish-ulavi-996a47352",
+      "slug": "linkedin"
+    },
+    {
+      "name": "X",
+      "handle": "@j_ulavi",
+      "url": "https://x.com/j_ulavi",
+      "slug": "x"
+    }
+  ],
+  "font": {
+    "family": "Bricolage Grotesque Variable",
+    "fallback": "'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, sans-serif"
+  },
+  "themes": {
+    "light": {
+      "card": "#FAF7F2",
+      "tile": "#F2ECE1",
+      "border": "#DFD7C8",
+      "text": "#14221B",
+      "muted": "#52635A",
+      "accent": "#1B4332",
+      "squares": ["#EAE3D5", "#B7E4C7", "#74C69D", "#40916C", "#1B4332"],
+      "avatarShades": ["#FAF7F2", "#EAE3D5", "#B7E4C7", "#74C69D", "#52B788", "#2D6A4F", "#1B4332"]
+    },
+    "dark": {
+      "card": "#0B120E",
+      "tile": "#111C16",
+      "border": "#213329",
+      "text": "#FAF7F2",
+      "muted": "#95A89D",
+      "accent": "#74C69D",
+      "squares": ["#16241C", "#1B4332", "#2D6A4F", "#52B788", "#74C69D"],
+      "avatarShades": ["#0B120E", "#16241C", "#1B4332", "#2D6A4F", "#40916C", "#52B788", "#95D5B2"]
+    }
+  }
+}

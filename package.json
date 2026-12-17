@@ -1,0 +1,20 @@
+{
+  "name": "chethan-github-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated square-based GitHub profile README generator",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.2.5",
+    "simple-icons": "14.12.0",
+    "subset-font": "2.4.0"
+  }
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="110" viewBox="0 0 1280 110" role="img" aria-label="Footer — git push origin main">
+  <title>Footer — git push origin main</title>
+  <style>
+    
+    .font-main { font-family: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    
+    @keyframes barFill {
+      0%, 88%, 100% { fill: #74C69D; opacity: 1; }
+      6% { fill: #16241C; opacity: 0.4; }
+      26% { fill: #74C69D; opacity: 1; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="109" rx="16" fill="#0B120E" stroke="#213329" />
+  
+    <text x="40" y="60" font-size="15" font-weight="700" fill="#FAF7F2" class="font-main">$ git push origin main</text>
+    <g><rect x="280" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.00s infinite;" /><rect x="304" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.06s infinite;" /><rect x="328" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.12s infinite;" /><rect x="352" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.18s infinite;" /><rect x="376" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.24s infinite;" /><rect x="400" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.30s infinite;" /><rect x="424" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.36s infinite;" /><rect x="448" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.42s infinite;" /><rect x="472" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.48s infinite;" /><rect x="496" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.54s infinite;" /><rect x="520" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.60s infinite;" /><rect x="544" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.66s infinite;" /><rect x="568" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.72s infinite;" /><rect x="592" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.78s infinite;" /><rect x="616" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.84s infinite;" /><rect x="640" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.90s infinite;" /><rect x="664" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 0.96s infinite;" /><rect x="688" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.02s infinite;" /><rect x="712" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.08s infinite;" /><rect x="736" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.14s infinite;" /><rect x="760" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.20s infinite;" /><rect x="784" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.26s infinite;" /><rect x="808" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.32s infinite;" /><rect x="832" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.38s infinite;" /><rect x="856" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.44s infinite;" /><rect x="880" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.50s infinite;" /><rect x="904" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.56s infinite;" /><rect x="928" y="47" width="16" height="16" rx="3.5" fill="#74C69D" style="animation: barFill 12s ease 1.62s infinite;" /></g>
+    <text x="1240" y="60" text-anchor="end" font-size="14.5" font-weight="600" fill="#74C69D" class="font-main">Everything up-to-date</text>
+  
+</svg>

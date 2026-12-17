@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="192" viewBox="0 0 630 192" role="img" aria-label="Project: VC-Studios">
+  <title>Project: VC-Studios</title>
+  <style>
+    
+    .font-main { font-family: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="191" rx="16" fill="#FAF7F2" stroke="#DFD7C8" />
+  
+    <rect x="28" y="32" width="12" height="12" rx="3" fill="#40916C" />
+    <text x="50" y="43" font-size="20" font-weight="700" fill="#14221B" class="font-main">VC-Studios</text>
+    <text x="600" y="43" text-anchor="end" font-size="18" font-weight="700" fill="#1B4332" class="font-main">-&gt;</text>
+
+    <text x="28" y="80" font-size="15" fill="#52635A" class="font-main">Editorial creative studio web experience focused on layout</text>
+    <text x="28" y="102" font-size="15" fill="#52635A" class="font-main">and performance.</text>
+
+    <line x1="28" y1="124" x2="602" y2="124" stroke="#DFD7C8" />
+    <circle cx="34" cy="152" r="5" fill="#E34F26" />
+    <text x="48" y="156" font-size="13" font-weight="600" fill="#14221B" class="font-main">HTML / CSS</text>
+    
+      <g transform="translate(180, 140)">
+        <rect x="0" y="0" width="84" height="24" rx="6" fill="#F2ECE1" stroke="#DFD7C8" />
+        <text x="42" y="16" text-anchor="middle" font-size="11" font-weight="600" fill="#52635A" class="font-main">Front-End</text>
+      </g>
+    
+      <g transform="translate(274, 140)">
+        <rect x="0" y="0" width="84" height="24" rx="6" fill="#F2ECE1" stroke="#DFD7C8" />
+        <text x="42" y="16" text-anchor="middle" font-size="11" font-weight="600" fill="#52635A" class="font-main">Design</text>
+      </g>
+    
+      <g transform="translate(368, 140)">
+        <rect x="0" y="0" width="84" height="24" rx="6" fill="#F2ECE1" stroke="#DFD7C8" />
+        <text x="42" y="16" text-anchor="middle" font-size="11" font-weight="600" fill="#52635A" class="font-main">Motion</text>
+      </g>
+    
+  
+</svg>

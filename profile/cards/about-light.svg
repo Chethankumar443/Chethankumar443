@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="292" viewBox="0 0 1280 292" role="img" aria-label="Recent Project Activity — Git Log">
+  <title>Recent Project Activity — Git Log</title>
+  <style>
+    
+    .font-main { font-family: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    
+    @keyframes lineDraw {
+      0%, 88%, 100% { stroke-dashoffset: 0; }
+      6% { stroke-dashoffset: 190; }
+      22% { stroke-dashoffset: 0; }
+    }
+    @keyframes rowPop {
+      0%, 88%, 100% { opacity: 1; }
+      6% { opacity: 0.15; }
+      18% { opacity: 1; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="291" rx="16" fill="#FAF7F2" stroke="#DFD7C8" />
+  
+    <text x="40" y="42" font-size="12" font-weight="700" letter-spacing="0.12em" fill="#52635A" class="font-main">GIT LOG --GRAPH · RECENT PROJECT ACTIVITY</text>
+    
+    <g transform="translate(1154, 24)">
+      <rect x="0" y="0" width="84" height="20" rx="5" fill="#F2ECE1" stroke="#DFD7C8" />
+      <text x="42" y="13.5" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#52635A" class="font-main">Sample data</text>
+    </g>
+  
+    <line x1="58" y1="90" x2="58" y2="242" stroke="#40916C" stroke-width="2.5" stroke-dasharray="190" style="animation: lineDraw 12s ease infinite;" />
+    
+      <g transform="translate(56, 96)" style="animation: rowPop 12s ease 0.00s infinite;">
+        <rect x="-4" y="-12" width="12" height="12" rx="3" fill="#1B4332" />
+        <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">e6b3fe0</text>
+        <rect x="94" y="-17" width="112" height="22" rx="5" fill="#F2ECE1" stroke="#DFD7C8" /><text x="150" y="-2" text-anchor="middle" font-size="11" font-weight="700" fill="#1B4332" class="font-main">HEAD -&gt; main</text>
+        <rect x="218" y="-17" width="154" height="22" rx="5" fill="#F2ECE1" stroke="#DFD7C8" />
+        <text x="295" y="-2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14221B" class="font-main">Brand-Sage-Skills</text>
+        <text x="388" y="-2" font-size="15" font-weight="500" fill="#14221B" class="font-main">Updated brand strategy &amp; modular AI skills workflow</text>
+        <text x="1176" y="-2" text-anchor="end" font-size="13" font-weight="500" fill="#52635A" class="font-main">Recent</text>
+      </g>
+    
+      <g transform="translate(56, 144)" style="animation: rowPop 12s ease 0.22s infinite;">
+        <rect x="-4" y="-12" width="12" height="12" rx="3" fill="#74C69D" />
+        <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">b93b491</text>
+        
+        <rect x="94" y="-17" width="154" height="22" rx="5" fill="#F2ECE1" stroke="#DFD7C8" />
+        <text x="171" y="-2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14221B" class="font-main">ClipCut</text>
+        <text x="264" y="-2" font-size="15" font-weight="500" fill="#14221B" class="font-main">Refined media clipping pipeline &amp; creator UI</text>
+        <text x="1176" y="-2" text-anchor="end" font-size="13" font-weight="500" fill="#52635A" class="font-main">Recent</text>
+      </g>
+    
+      <g transform="translate(56, 192)" style="animation: rowPop 12s ease 0.44s infinite;">
+        <rect x="-4" y="-12" width="12" height="12" rx="3" fill="#74C69D" />
+        <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">c90a0f5</text>
+        
+        <rect x="94" y="-17" width="154" height="22" rx="5" fill="#F2ECE1" stroke="#DFD7C8" />
+        <text x="171" y="-2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14221B" class="font-main">VC-Studios</text>
+        <text x="264" y="-2" font-size="15" font-weight="500" fill="#14221B" class="font-main">Shipped editorial studio layout &amp; motion polish</text>
+        <text x="1176" y="-2" text-anchor="end" font-size="13" font-weight="500" fill="#52635A" class="font-main">Recent</text>
+      </g>
+    
+      <g transform="translate(56, 240)" style="animation: rowPop 12s ease 0.66s infinite;">
+        <rect x="-4" y="-12" width="12" height="12" rx="3" fill="#74C69D" />
+        <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">e0072ee</text>
+        
+        <rect x="94" y="-17" width="154" height="22" rx="5" fill="#F2ECE1" stroke="#DFD7C8" />
+        <text x="171" y="-2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14221B" class="font-main">IndiaSkills</text>
+        <text x="264" y="-2" font-size="15" font-weight="500" fill="#14221B" class="font-main">2025 State Bronze Medal -&gt; Targeting 2027 Gold</text>
+        <text x="1176" y="-2" text-anchor="end" font-size="13" font-weight="500" fill="#52635A" class="font-main">Milestone</text>
+      </g>
+    
+  
+</svg>
