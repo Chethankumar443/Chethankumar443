@@ -48,6 +48,12 @@
         <text x="318" y="0" text-anchor="end" font-size="14" font-weight="600" fill="#95A89D" class="font-main">3%</text>
       </g>
     
+      <g transform="translate(274, 206)">
+        <rect x="0" y="-11" width="14" height="14" rx="3.5" fill="#F7DF1E" />
+        <text x="24" y="0" font-size="14.5" font-weight="600" fill="#FAF7F2" class="font-main">JavaScript</text>
+        <text x="318" y="0" text-anchor="end" font-size="14" font-weight="600" fill="#95A89D" class="font-main">4%</text>
+      </g>
+    
       <g transform="translate(274, 244)">
         <rect x="0" y="-11" width="14" height="14" rx="3.5" fill="#663399" />
         <text x="24" y="0" font-size="14.5" font-weight="600" fill="#FAF7F2" class="font-main">CSS</text>
