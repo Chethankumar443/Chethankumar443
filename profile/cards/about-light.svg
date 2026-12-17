@@ -31,25 +31,15 @@
     
       <g transform="translate(56, 96)" style="animation: rowPop 12s ease 0.00s infinite;">
         <rect x="-4" y="-12" width="12" height="12" rx="3" fill="#1B4332" />
-        <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">06e9d56</text>
+        <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">c4e2aa8</text>
         <rect x="94" y="-17" width="112" height="22" rx="5" fill="#F2ECE1" stroke="#DFD7C8" /><text x="150" y="-2" text-anchor="middle" font-size="11" font-weight="700" fill="#1B4332" class="font-main">HEAD -&gt; main</text>
         <rect x="218" y="-17" width="154" height="22" rx="5" fill="#F2ECE1" stroke="#DFD7C8" />
-        <text x="295" y="-2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14221B" class="font-main">Chethankumar443</text>
-        <text x="388" y="-2" font-size="15" font-weight="500" fill="#14221B" class="font-main">Delete profile/avatar.jpg</text>
+        <text x="295" y="-2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14221B" class="font-main">Brand-Sage-Skills</text>
+        <text x="388" y="-2" font-size="15" font-weight="500" fill="#14221B" class="font-main">Redesign README with SAGE SVG header, direct links, and updated badges</text>
         <text x="1176" y="-2" text-anchor="end" font-size="13" font-weight="500" fill="#52635A" class="font-main">2026-12-17</text>
       </g>
     
       <g transform="translate(56, 144)" style="animation: rowPop 12s ease 0.22s infinite;">
-        <rect x="-4" y="-12" width="12" height="12" rx="3" fill="#74C69D" />
-        <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">c4e2aa8</text>
-        
-        <rect x="94" y="-17" width="154" height="22" rx="5" fill="#F2ECE1" stroke="#DFD7C8" />
-        <text x="171" y="-2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14221B" class="font-main">Brand-Sage-Skills</text>
-        <text x="264" y="-2" font-size="15" font-weight="500" fill="#14221B" class="font-main">Redesign README with SAGE SVG header, direct links, and updated badges</text>
-        <text x="1176" y="-2" text-anchor="end" font-size="13" font-weight="500" fill="#52635A" class="font-main">2026-12-17</text>
-      </g>
-    
-      <g transform="translate(56, 192)" style="animation: rowPop 12s ease 0.44s infinite;">
         <rect x="-4" y="-12" width="12" height="12" rx="3" fill="#74C69D" />
         <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">946d1e0</text>
         
@@ -59,7 +49,7 @@
         <text x="1176" y="-2" text-anchor="end" font-size="13" font-weight="500" fill="#52635A" class="font-main">2026-11-29</text>
       </g>
     
-      <g transform="translate(56, 240)" style="animation: rowPop 12s ease 0.66s infinite;">
+      <g transform="translate(56, 192)" style="animation: rowPop 12s ease 0.44s infinite;">
         <rect x="-4" y="-12" width="12" height="12" rx="3" fill="#74C69D" />
         <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">04b564f</text>
         
@@ -67,6 +57,16 @@
         <text x="171" y="-2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14221B" class="font-main">ClipCut</text>
         <text x="264" y="-2" font-size="15" font-weight="500" fill="#14221B" class="font-main">Refactor landing page typography/motion, Faster-Whisper ASR, and FFmp…</text>
         <text x="1176" y="-2" text-anchor="end" font-size="13" font-weight="500" fill="#52635A" class="font-main">2026-11-28</text>
+      </g>
+    
+      <g transform="translate(56, 240)" style="animation: rowPop 12s ease 0.66s infinite;">
+        <rect x="-4" y="-12" width="12" height="12" rx="3" fill="#74C69D" />
+        <text x="24" y="-2" font-size="13.5" font-weight="700" fill="#1B4332" class="font-main">d4d5401</text>
+        
+        <rect x="94" y="-17" width="154" height="22" rx="5" fill="#F2ECE1" stroke="#DFD7C8" />
+        <text x="171" y="-2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14221B" class="font-main">cvrhhr</text>
+        <text x="264" y="-2" font-size="15" font-weight="500" fill="#14221B" class="font-main">Initial commit</text>
+        <text x="1176" y="-2" text-anchor="end" font-size="13" font-weight="500" fill="#52635A" class="font-main">2026-09-10</text>
       </g>
     
   
